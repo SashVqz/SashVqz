@@ -10,9 +10,9 @@ Design AI architectures (Computer Vision, ML, DL), optimizing and simulations us
   <a href="mailto:alvaro.vazquez.1716@gmail.com">
     <img src="https://api.iconify.design/simple-icons/gmail.svg?color=white" height="90" alt="Gmail" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/%C3%A1lvaro-v%C3%A1zquez-384956323/">
+  <!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/%C3%A1lvaro-v%C3%A1zquez-384956323/">
     <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=white" height="90" alt="LinkedIn" />
-  </a>
+  </a> -->
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.canva.com/design/DAG2Cc_0F7c/vVMD9dziFIO3ZNHDV7YiMA/view?utm_content=DAG2Cc_0F7c&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he79ba6d0c3">
     <img src="https://api.iconify.design/simple-icons/googledrive.svg?color=white" height="90" alt="Resume" />
   </a>
